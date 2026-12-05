@@ -26,6 +26,8 @@
 
 ## 1. Project Overview
 
+76.3% of buyers in 2011 cohorts drop off after their first month (from 100% at Index 1 to 23.7% average at Index 2), so a retention team should shift early lifecycle spend into a 7-, 14-, and 30-day second-order onboarding flow while protecting VIPs (74.6% of revenue) and targeting high-AOV At-Risk buyers.
+
 Top-line transaction totals often mask high customer turnover after an initial purchase. This project investigates **when customers churn after their first order, how revenue is distributed across behavioral customer segments, and how customer quality varies across monthly acquisition cohorts** between December 2010 and November 2011.
 
 By combining **time-based Cohort Retention analysis** with **RFM (Recency, Frequency, Monetary) quintile segmentation** in T-SQL and visualizing the combined lifecycle in Tableau, the analysis distinguishes one-time buyers from repeat high-value customers.
